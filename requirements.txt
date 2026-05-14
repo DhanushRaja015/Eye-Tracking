@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+pyttsx3
+screeninfo
+Pillow
+SpeechRecognition
+pyaudio
